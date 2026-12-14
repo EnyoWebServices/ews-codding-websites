@@ -71,11 +71,11 @@ export const WORK = ["cycle-ews", "website-ews", "shoping-ews", "shopin-3-ews", 
 );
 
 export const CLIENTS = [
-  ["/wp-content/uploads/2024/02/savleenkaurimg.jpeg", "Savleen Kaur"],
-  ["/wp-content/uploads/2023/11/digitalseller-ews-cleint-150x150.jpg", "Digitalseller"],
-  ["/wp-content/uploads/2023/11/deserted-cafe-and-lounge-ews-cleint-150x150.jpg", "Desserted Cafe & lounge"],
-  ["/wp-content/uploads/2023/11/digitalstudy-ews-cleint-150x150.jpg", "DigitalStudy"],
-  ["/wp-content/uploads/2023/11/voicing-client-ews-150x150.jpg", "Voicing"],
+  ["/client-logos/savlin kaur acadmy.webp", "Savleen Kaur"],
+  ["/client-logos/digital seller.webp", "Digitalseller"],
+  ["/client-logos/deserted-cafe-and-lounge.webp", "Desserted Cafe & lounge"],
+  ["/client-logos/digitalstudy.webp", "DigitalStudy"],
+  ["/client-logos/voicing-client.webp", "Voicing"],
 ];
 
 export const CLIENTS_SECONDARY = [

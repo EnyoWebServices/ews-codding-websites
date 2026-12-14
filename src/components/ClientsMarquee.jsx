@@ -24,8 +24,8 @@ export default function ClientsMarquee() {
       <div className="client-slider mt-8 space-y-4 overflow-hidden py-4 sm:mt-10 sm:space-y-6 sm:py-8 [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
         <div className="overflow-hidden">
           <div className="client-track client-track-left">
-            <Group />
-            <Group hidden />
+            <Group localImages />
+            <Group hidden localImages />
           </div>
         </div>
         <div className="overflow-hidden">

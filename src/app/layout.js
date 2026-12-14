@@ -12,7 +12,7 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { absolute: SEO.home.title },
   description: SEO.home.description,
-  icons: { icon: "/wp-content/uploads/2023/09/cropped-cropped-ews-logo-trns-1-270x270.png" },
+  icons: { icon: "/logo.png" },
   other: { "theme-color": "#1bb0ce", "msvalidate.01": SITE.verification.msvalidate, "p:domain_verify": SITE.verification.pinterest },
   verification: { google: SITE.verification.google, yandex: SITE.verification.yandex },
 };
