@@ -17,11 +17,14 @@ import WhyUs from "@/components/WhyUs";
 import ServiceShowcase from "@/components/ServiceShowcase";
 import ServiceRibbon from "@/components/ServiceRibbon";
 import SectionDots from "@/components/SectionDots";
+import ABOUT_IMAGE from "../../public/enyoweb/enyowebservices-office-door3.webp";
+
+
 
 export const metadata = meta({ title: SEO.home.title, description: SEO.home.description, path: "/" });
 
 const HEADLINE = "Websites & Ads That Multiply Your Profits.";
-const ABOUT_IMAGE = asset("/wp-content/uploads/2023/09/enyowebservices-office-door3.png");
+// const ABOUT_IMAGE = asset("../../public/enyoweb/enyowebservices-office-door3.webp");
 
 const PILLARS = [
   [Palette, "We Build Brands", "Turning Ideas into Reality with Our Exceptional Branding Strategies."],
