@@ -1,4 +1,5 @@
 import { Nunito, Plus_Jakarta_Sans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -24,6 +25,19 @@ export default function RootLayout({ children }) {
     <html lang="en-GB" className={`${nunito.variable} ${display.variable}`}>
     
       <body>
+        <Script id="gtm-init" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+            window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          `}
+        </Script>
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-N7JCVT2T"
+          strategy="beforeInteractive"
+        />
         <Navbar />
         <main>{children}</main>
         <Footer />
