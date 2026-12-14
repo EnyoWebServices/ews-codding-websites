@@ -12,7 +12,7 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { absolute: SEO.home.title },
   description: SEO.home.description,
-  icons: { icon: "/logo.png" },
+  icons: { icon: "/images-modified.png" },
   other: { "theme-color": "#1bb0ce", "msvalidate.01": SITE.verification.msvalidate, "p:domain_verify": SITE.verification.pinterest },
   verification: { google: SITE.verification.google, yandex: SITE.verification.yandex },
 };

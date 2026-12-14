@@ -1,6 +1,7 @@
 import Reveal from "./Reveal";
 import { AdsVisual, DesignVisual, SocialVisual } from "./ServiceVisualsA";
 import { AutomationVisual, WebVisual, SeoVisual } from "./ServiceVisualsB";
+import ServiceRibbon from "./ServiceRibbon";
 
 const ITEMS = [
   {
@@ -37,9 +38,13 @@ const ITEMS = [
 
 export default function ServiceShowcase() {
   return (
-    <section className="relative isolate overflow-hidden bg-gradient-to-b from-paper via-[#f2eeff] to-[#eef1fe] pb-16 pt-10 md:pb-24 md:pt-14">
+    <section className="relative isolate overflow-hidden bg-gradient-to-b from-paper via-[#f2eeff] to-[#eef1fe] pb-16 md:pb-24">
       <div aria-hidden className="float pointer-events-none absolute -left-32 top-40 -z-10 h-96 w-96 rounded-full bg-brand-violet/15 blur-3xl" />
       <div aria-hidden className="float pointer-events-none absolute -right-32 bottom-20 -z-10 h-96 w-96 rounded-full bg-brand-cyan/20 blur-3xl" style={{ "--d": "2s" }} />
+
+      <div className="mb-5 md:mb-6">
+        <ServiceRibbon />
+      </div>
 
       <div className="container-x">
         <Reveal className="mb-8 text-left md:mb-12">

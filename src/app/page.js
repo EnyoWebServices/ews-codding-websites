@@ -15,7 +15,6 @@ import Testimonials from "@/components/Testimonials";
 import HowItStarts from "@/components/HowItStarts";
 import WhyUs from "@/components/WhyUs";
 import ServiceShowcase from "@/components/ServiceShowcase";
-import ServiceRibbon from "@/components/ServiceRibbon";
 import SectionDots from "@/components/SectionDots";
 import ABOUT_IMAGE from "../../public/enyoweb/enyowebservices-office-door3.webp";
 
@@ -148,9 +147,6 @@ export default function Home() {
       </section>
 
       {/* SERVICES */}
-      <section className="relative overflow-hidden bg-paper py-3">
-        <ServiceRibbon />
-      </section>
       <div id="services">
         <ServiceShowcase />
       </div>
