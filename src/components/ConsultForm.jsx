@@ -7,7 +7,7 @@ const field =
   "w-full rounded-2xl border border-brand-purple/15 bg-white px-4 py-3 text-ink placeholder:text-slate-400 focus:border-brand-violet focus:outline-none focus:ring-2 focus:ring-brand-violet/30";
 
 // Form ka data Google Sheet mein jata hai, phir customer Thank You page par pahunchta hai.
-export default function ConsultForm({ id = "consult-form" }) {
+export default function ConsultForm({ id = "consult-form", onSuccess }) {
   const router = useRouter();
   const [status, setStatus] = useState("idle");
   const [messageLength, setMessageLength] = useState(0);
@@ -34,6 +34,7 @@ export default function ConsultForm({ id = "consult-form" }) {
         sessionStorage.setItem("enyo_lead_name", firstName);
         sessionStorage.setItem("enyo_lead_pending", "1");
       } catch {}
+      onSuccess?.();
       router.push("/thank-you/");
     } catch {
       setStatus("error");

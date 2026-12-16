@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE, SEO } from "@/data/site";
 import FloatingContact from "@/components/FloatingContact";
+import ScrollConsultPopup from "@/components/ScrollConsultPopup";
 
 const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
 const display = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-display", display: "swap", weight: ["600", "700", "800"] });
@@ -42,6 +43,7 @@ export default function RootLayout({ children }) {
         <main>{children}</main>
         <Footer />
         <FloatingContact />
+        <ScrollConsultPopup />
       </body>
     </html>
   );
